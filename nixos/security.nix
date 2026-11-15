@@ -1,3 +1,4 @@
+{ lib, ... }:
 {
   # Required for Run0 & Sway
   security = {
@@ -14,12 +15,20 @@
     polkit.enable = true;
 
     # Another SUID bites the dust
-    wrappers.pkexec.enable = false;
+    # Only thing left is gnome-keyring-daemon
+    wrappers = {
+      umount.enable = false;
+      mount.enable = false;
+      pkexec.enable = false;
+    };
 
     # For this to be false, greetd must be used.
-    # This is true everywhere except WSL. 
+    # This is true everywhere except WSL.
     # shadow.enable = false
+    account-utils.enable = true;
   };
+
+  programs.fuse.enable = lib.mkForce false;
 
   # Only use the good stuff
   programs.ssh.ciphers = [
