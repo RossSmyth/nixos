@@ -49,9 +49,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "d0707bc3bf7b0c5987bfae9acacbea1ca5347a7e",
-      "url": "https://github.com/nix-community/home-manager/archive/d0707bc3bf7b0c5987bfae9acacbea1ca5347a7e.tar.gz",
-      "hash": "sha256-+65dhTr+3SE1sQtDQA3e/5k50SPRx8uMi7ULj0MZx8I="
+      "revision": "f06f91ad43ac40f9919a32d671feff3777260870",
+      "url": "https://github.com/nix-community/home-manager/archive/f06f91ad43ac40f9919a32d671feff3777260870.tar.gz",
+      "hash": "sha256-qbubcicmDsxsUVthUv5WFdfAdWdFfyQmlPjSkFQ4MZs="
     },
     "nix-index-database": {
       "type": "Git",
@@ -75,9 +75,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "ba02e6a37a9facb3b9f9ce2a32e3890d192bae87",
-      "url": "https://github.com/Infinidoge/nix-minecraft/archive/ba02e6a37a9facb3b9f9ce2a32e3890d192bae87.tar.gz",
-      "hash": "sha256-UnTC9lImbzmO3j4hdjQRWXDcf5XSpUIF8RBxImggaWk="
+      "revision": "fcb84e73ad9601b13be72a1f0c47b72306b6de29",
+      "url": "https://github.com/Infinidoge/nix-minecraft/archive/fcb84e73ad9601b13be72a1f0c47b72306b6de29.tar.gz",
+      "hash": "sha256-uW+OtV7QOlT3lmf2Xz5+PHOG1kE0CfBT8w1fg8rACSI="
     },
     "nixos-hardware": {
       "type": "Git",
@@ -88,9 +88,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "ea392e95934155edf72f1caece1d6ba4d05cbcbb",
-      "url": "https://github.com/nixos/nixos-hardware/archive/ea392e95934155edf72f1caece1d6ba4d05cbcbb.tar.gz",
-      "hash": "sha256-cwreYPsXjb0jPbE1BJAugOc+xXi4UfH6U3WLJJ3NBdU="
+      "revision": "274a526859231d19c0de183ffb3b97857461b6c8",
+      "url": "https://github.com/nixos/nixos-hardware/archive/274a526859231d19c0de183ffb3b97857461b6c8.tar.gz",
+      "hash": "sha256-StunNPOxevK93m78TUXd9/29ICxojoQiyM+wOK4g+wo="
     },
     "nixos-wsl": {
       "type": "Git",
@@ -109,8 +109,8 @@
       "type": "Channel",
       "name": "nixos-unstable",
       "artifact": "nixexprs.tar.zst",
-      "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1132319.e713fda5ec9f/nixexprs.tar.zst",
-      "hash": "sha256-SBSMjrMszjivAkz/ppocNu6AF7GIxCeLJvV/V5C1fTg="
+      "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1133805.c555305170f8/nixexprs.tar.zst",
+      "hash": "sha256-F5k2iGWFHyuGmoT591I+1h26ZbdInh3jETd62cCn8W4="
     }
   },
   "version": 8
