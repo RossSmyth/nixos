@@ -6,6 +6,6 @@
   programs.firefox.enable = true;
 
   home.packages = [
-    pkgs.feishin
+    pkgs.rufin
   ];
 }
