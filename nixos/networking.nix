@@ -1,4 +1,5 @@
 { pkgs, lib, ... }: {
+  networking.nftables.enable = true;
 
   # We need something to supply resolv.conf.
   # nm isn't doing it.
