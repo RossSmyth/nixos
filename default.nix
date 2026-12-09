@@ -58,6 +58,7 @@ in
       ./nixos/security.nix
       ./nixos/wireless.nix
       ./nixos/niri.nix
+      ./nixos/tailscale.nix
     ];
   };
   trent = mkMachine {
