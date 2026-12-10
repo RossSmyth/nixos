@@ -74,8 +74,13 @@ in
   };
 
   # Expose to the world
-  services.caddy.virtualHosts."photos.rsmyth.net".extraConfig = ''
-    encode
-    reverse_proxy localhost:${toString cfg.port}
-  '';
+  # services.caddy.virtualHosts."photos.rsmyth.net".extraConfig = ''
+  #   encode
+  #   reverse_proxy localhost:${toString cfg.port}
+  # '';
+
+  # Expose to the tailnet
+  # This doesn't actually work lol
+  # services.tailscale.serve.services.photos.endpoints."tcp:443" =
+  #   "http://localhost:${toString cfg.port}";
 }

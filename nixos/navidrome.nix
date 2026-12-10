@@ -73,8 +73,12 @@ in
     '';
   };
 
-  services.caddy.virtualHosts."music.rsmyth.net".extraConfig = ''
-    encode
-    reverse_proxy unix//${config.systemd.services.navidrome.serviceConfig.RootDirectory}/server.socket
-  '';
+  # services.caddy.virtualHosts."music.rsmyth.net".extraConfig = ''
+  #   encode
+  #   reverse_proxy unix//${config.systemd.services.navidrome.serviceConfig.RootDirectory}/server.socket
+  # '';
+
+  # lol this doesn't work
+  # services.tailscale.serve.services.music.endpoints."tcp:443" =
+  #   "https://unix:/${config.systemd.services.navidrome.serviceConfig.RootDirectory}/server.socket";
 }

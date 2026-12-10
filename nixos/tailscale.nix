@@ -1,4 +1,4 @@
-{ config, ... }:
+{ config, lib, ... }:
 let
   cfg = config.services.tailscale;
 in
@@ -11,4 +11,8 @@ in
   systemd.services.tailscaled.serviceConfig.Environment = [
     "TS_DEBUG_FIREWALL_MODE=nftables"
   ];
+
+  # This doesn't terminate TLS and is basically useless.
+  # There's an undocumented format you can use instead but I will not.
+  # services.tailscale.serve.enable = lib.mkIf (cfg.serve.services != { }) true;
 }

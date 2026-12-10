@@ -100,11 +100,14 @@ in
     };
   };
 
-  services.caddy.virtualHosts."dns.rsmyth.net".extraConfig = ''
-    	@public not remote_ip private_ranges
-     	abort @public
+  # services.caddy.virtualHosts."dns.rsmyth.net".extraConfig = ''
+  #   	@public not remote_ip private_ranges
+  #    	abort @public
 
-      encode
-      reverse_proxy ${toString cfg.settings.http.address}
-  '';
+  #     encode
+  #     reverse_proxy ${toString cfg.settings.http.address}
+  # '';
+
+  # Doesn't actually work
+  # services.tailscale.serve.services.dns.endpoints."tcp:443" = "http://${cfg.settings.http.address}";
 }
