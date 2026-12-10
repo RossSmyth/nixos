@@ -25,6 +25,7 @@ in
       ./nixos/wired.nix
       ./nixos/niri.nix
       ./nixos/steam.nix
+      ./nixos/tailscale.nix
       # Broken for now
       # ./nixos/g920.nix
     ];
