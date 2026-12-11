@@ -99,6 +99,7 @@ in
       ./nixos/navidrome.nix
       ./nixos/adguard.nix
       ./nixos/wired.nix
+      ./nixos/tailscale.nix
     ];
   };
 }
