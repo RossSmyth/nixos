@@ -73,6 +73,11 @@ in
     '';
   };
 
+  services.immich-public-proxy = {
+    enable = true;
+    immichUrl = "http://localhost:${toString cfg.port}";
+  };
+
   # Expose to the world
   # services.caddy.virtualHosts."photos.rsmyth.net".extraConfig = ''
   #   encode
