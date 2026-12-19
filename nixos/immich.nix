@@ -76,6 +76,11 @@ in
   services.immich-public-proxy = {
     enable = true;
     immichUrl = "http://localhost:${toString cfg.port}";
+    port = 3057;
+    settings.ipp = {
+      allowDownload = 1;
+      gallery.showExpiryDate = true;
+    };
   };
 
   # Expose to the world
