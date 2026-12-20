@@ -35,20 +35,16 @@
         "flakes"
       ];
       nix-path = config.nix.nixPath;
-      accept-flake-config = true;
       auto-optimise-store = true;
-      keep-derivations = true;
-      keep-outputs = true;
       http3 = true;
+      flake-registry = "";
     };
     channel.enable = false;
     gc.automatic = true;
   };
 
   # Pin nixpkgs to a symlink in /etc
-  environment.etc = {
-    "nixos/nixpkgs".source = builtins.storePath pkgs.path;
-  };
+  environment.etc."nixos/nixpkgs".source = builtins.storePath pkgs.path;
 
   # Without these I cannot build the system without doing silly stuff
   environment.systemPackages = with pkgs; [
