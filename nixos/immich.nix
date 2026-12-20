@@ -83,11 +83,11 @@ in
     };
   };
 
-  # Expose to the world
-  # services.caddy.virtualHosts."photos.rsmyth.net".extraConfig = ''
-  #   encode
-  #   reverse_proxy localhost:${toString cfg.port}
-  # '';
+  # Expose ipp to the world.
+  services.caddy.virtualHosts."photos.rsmyth.net".extraConfig = ''
+    encode
+    reverse_proxy localhost:${toString config.services.immich-public-proxy.port}
+  '';
 
   # Expose to the tailnet
   # This doesn't actually work lol
